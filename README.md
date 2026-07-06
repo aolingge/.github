@@ -6,6 +6,8 @@ This special `.github` repository holds default community health files for repos
 
 | File | Purpose |
 | --- | --- |
+| `CONTRIBUTING.md` | Default contribution and verification expectations. |
+| `SECURITY.md` | Default private vulnerability reporting guidance. |
 | `.github/FUNDING.yml` | Shared sponsorship link. |
 | `.github/pull_request_template.md` | Default pull request checklist for small repositories. |
 | `.github/ISSUE_TEMPLATE/repo-improvement.yml` | Default issue form for documentation, verification, and repo-health improvements. |
